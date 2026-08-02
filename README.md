@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-HECH950315HGTRMC08
+HECH950315HGTRMC08
